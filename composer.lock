@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "033fa8cd9ba2a55c9bef8cfa4aa907d5",
+    "content-hash": "4457c42de70ad541e0201662f1f0a8ac",
     "packages": [
         {
             "name": "nette/application",
@@ -1095,12 +1095,12 @@
     ],
     "aliases": [],
     "minimum-stability": "stable",
-    "stability-flags": [],
+    "stability-flags": {},
     "prefer-stable": false,
     "prefer-lowest": false,
     "platform": {
-        "php": "8.0.* || 8.1.* || 8.2.*"
+        "php": "8.0.* || 8.1.* || 8.2.* || 8.3.*"
     },
-    "platform-dev": [],
-    "plugin-api-version": "2.6.0"
+    "platform-dev": {},
+    "plugin-api-version": "2.9.0"
 }
